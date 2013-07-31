@@ -8,7 +8,7 @@ I will be going through two books to start:
  
 1. Head First Programming - This book servers as a refresh for me on programing basics and standards.
                             It also uses Python as its Language of choice. So it is included in this repo.
-2. Head First Python - This book should cover Python and who it should look and be written. I'm hopping for something more advanced from this book as well.
+2. Head First Python - This book should cover Python and how it should look and be written. I'm hopping for something more advanced from this book as well.
 
 Once I have finished these books. The repo will Server as a history for me and others who decide to complete these two books. It will also house my personal Projects that I dean worthy of being placed on a public repo.
 
