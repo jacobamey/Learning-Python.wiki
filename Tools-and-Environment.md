@@ -1,8 +1,8 @@
 This page is just a brief description of what I have decided to use.
 
-**Operating System:**
-
+**Operating System:** 
 ***
+
 **Fedora 19** - My day job is that of a Linux Systems Administrator. So Linux is my preferred working
             environment.Fedora, I have always found to be a fun distro. Uses the same package management
             system as my work environment and is well suited for forward development vs CentOS or Red Hat
