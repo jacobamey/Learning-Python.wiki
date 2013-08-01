@@ -32,7 +32,7 @@ This page is just a brief description of what I have decided to use.
          work. I will try to be the Python Guru :-) The current version I am working with is 3.2.3
 
 **Links:**
-[OS - Fedora](http://fedoraproject.org/)
-[IDE - PyCarm](http://www.jetbrains.com/pycharm/)
-[IDE - Aptana (Free)](http://www.aptana.com/)
+[OS - Fedora](http://fedoraproject.org/) |
+[IDE - PyCarm](http://www.jetbrains.com/pycharm/) |
+[IDE - Aptana (Free)](http://www.aptana.com/) |
 [Language - Python](http://www.python.org/getit/)
