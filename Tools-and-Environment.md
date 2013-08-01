@@ -1,7 +1,8 @@
 This page is just a brief description of what I have decided to use.
-
-**Operating System:** 
+ 
 ***
+
+**Operating System:**
 
 **Fedora 19** - My day job is that of a Linux Systems Administrator. So Linux is my preferred working
             environment.Fedora, I have always found to be a fun distro. Uses the same package management
@@ -9,9 +10,10 @@ This page is just a brief description of what I have decided to use.
             whose packages are very old (Stability reasons for enterprise work). Fedora 19 allows me to
             easily use newer Python versions and other software.
 
-**IDE:**
+
 
 ***
+**IDE:**
 
 **PyCharm** - I did a lot of searching and have experimented with many different Development Environments.
           None come close to PyCharm when talking about Python. (To me anyways) It has awesome Integration
@@ -19,9 +21,10 @@ This page is just a brief description of what I have decided to use.
           experimenting with soon. It does cost though. So if you want something free that works well I
           recommend Aptana.
 
-**Language:**
+
 
 ***
+**Language:**
 
 **Python** - The Language of choice currently. I had a class involving Python a few years ago and really liked
          it. Lately I have been feeling the limitations of Shell scripting and have always wanted a true
