@@ -20,3 +20,15 @@ The coding was all based around a Guessing game. in the beginning you form a ver
 3. Assignment sets a name to a value.
 4. A named value is stored in a "variable".
 
+**Python Tools Covered:**
+
+* if/else branches
+* while loops
+* = assignment operator
+* == equality operator
+* != inequality operator
+* > greater than operator
+* print() displays a message on screen
+* input() gets and returns user input
+* int() converts characters to numbers
+* randint() produces a random number
