@@ -14,10 +14,12 @@ The only exception will be ERATA found. This will be committed (if possible in o
 Documentation will be done on a chapter Basis. I will not start documentation until after I have finished the exercises and reading for a given chapter. 
 
 **Documentation will have:**
+
 A Brief description of what the chapter covered.
 A over view of the code concepts covered.
 
 **Documentation may Have:**
+
 Any ERATA if discovered. to include description and fix if I was able to fix it.
 Definitions for important concepts and wording.
 anything else I deemed important and would want to be able to refer back to.
