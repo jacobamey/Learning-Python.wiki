@@ -1,10 +1,12 @@
 **Welcome to the python wiki!**
 
+***
+
 I'm not sure if others will visit or stumble upon my code. Just in case I will do my best to update the wiki with pertinent information involving my code and projects.
 
 As it stands, I am currently in the phase of learning python.
 
-I will be going through two books to start:
+**I will be going through two books to start:**
  
 **Head First Programming** - This book servers as a refresh for me on programing basics and standards.
                          It also uses Python as its Language of choice. So it is included in this repo.
@@ -19,5 +21,10 @@ I will be going through two books to start:
 Once I have finished these books. The repo will Server as a history for me and others who decide to complete these two books. It will also house my personal Projects that I dean worthy of being placed on a public repo.
 
 More to come, thanks for visiting.
+
+**Links:** 
+[Head First Programming](http://www.headfirstlabs.com/books/hfprog/) |
+[Head First python](http://www.headfirstlabs.com/books/hfpython/)
+
 
 
