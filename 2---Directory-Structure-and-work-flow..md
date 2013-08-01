@@ -35,7 +35,9 @@ Under these directories I will have directories based on chapters.
 Chapter directories will contain code only.
 
 Example:
+HF-Programing
 
-_HF-Programming_
-      _|_ HFP-CH1_
-             _|_ code.py_
+      HFP-CH1
+
+         code.py
+
