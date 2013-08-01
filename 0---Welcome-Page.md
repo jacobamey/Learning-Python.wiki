@@ -14,3 +14,5 @@ I will be going through two books to start:
 Once I have finished these books. The repo will Server as a history for me and others who decide to complete these two books. It will also house my personal Projects that I dean worthy of being placed on a public repo.
 
 More to come, thanks for visiting.
+
+![HF Programming](http://www.headfirstlabs.com/Images/hfprog_cover.gif)
