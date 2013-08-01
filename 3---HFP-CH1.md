@@ -4,7 +4,7 @@
 
 **Description:**
 
-Chapter 1 jumped right in to Variables and basic if/else branch statements. It literally covered the primary basis to right most small and simple programs that you would need in a scripting type work environment. While going over the Base of programing it covered basic information about python, How its Interpreted and the IDLE application.
+Chapter 1 jumped right in to Variables and basic if/else branch statements. It literally covered the primary basis to write most small and simple programs that you would need in a scripting type work environment. While going over the Base of programing it covered basic information about python, How its Interpreted and the IDLE application.
 
 **The Code:**
 
