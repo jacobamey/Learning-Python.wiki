@@ -18,7 +18,7 @@ As it stands, I am currently in the phase of learning python.
 ![HF Python](http://www.headfirstlabs.com/Images/hf_python_cover.jpg)
 
 
-Once I have finished these books. The repo will Server as a history for me and others who decide to complete these two books. It will also house my personal Projects that I dean worthy of being placed on a public repo.
+Once I have finished these books. The repo will Server as a history for me and others who decide to complete these two books. It will also house my personal Projects that I deem worthy of being placed on a public repo.
 
 More to come, thanks for visiting.
 
