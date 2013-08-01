@@ -35,6 +35,7 @@ Under these directories I will have directories based on chapters.
 Chapter directories will contain code only.
 
 Example:
+
 HF-Programing
 
       HFP-CH1
