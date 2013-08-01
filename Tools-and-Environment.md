@@ -5,7 +5,7 @@ This page is just a brief description of what I have decided to use.
 **Operating System:**
 
 **Fedora 19** - My day job is that of a Linux Systems Administrator. So Linux is my preferred working
-            environment.Fedora, I have always found to be a fun distro. Uses the same package management
+            environment.Fedora, I have always found to be a fun Distro. Uses the same package management
             system as my work environment and is well suited for forward development vs CentOS or Red Hat
             whose packages are very old (Stability reasons for enterprise work). Fedora 19 allows me to
             easily use newer Python versions and other software.
@@ -28,7 +28,11 @@ This page is just a brief description of what I have decided to use.
 
 **Python** - The Language of choice currently. I had a class involving Python a few years ago and really liked
          it. Lately I have been feeling the limitations of Shell scripting and have always wanted a true
-         Language under my belt. I decided Python would be it. We alredy have a PHP and Perl Guru at my
+         Language under my belt. I decided Python would be it. We already have a PHP and Perl Guru at my
          work. I will try to be the Python Guru :-) The current version I am working with is 3.2.3
 
 **Links:**
+[OS - Fedora](http://fedoraproject.org/)
+[IDE - PyCarm](http://www.jetbrains.com/pycharm/)
+[IDE - Aptana (Free)](http://www.aptana.com/)
+[Language - Python](http://www.python.org/getit/)
