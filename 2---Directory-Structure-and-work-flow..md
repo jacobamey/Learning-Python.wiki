@@ -16,7 +16,7 @@ Documentation will be done on a chapter Basis. I will not start documentation un
 **Documentation will have:**
 
 A Brief description of what the chapter covered.
-A over view of the code concepts covered.
+A overview of the code concepts covered.
 
 **Documentation may Have:**
 
