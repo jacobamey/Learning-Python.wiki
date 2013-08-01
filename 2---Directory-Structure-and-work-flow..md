@@ -36,9 +36,5 @@ Chapter directories will contain code only.
 
 Example:
 
-HF-Programing
-
-      HFP-CH1
-
-         code.py
+HF-Programing/HFP-CH1/code.py
 
