@@ -1,5 +1,7 @@
 ### Chapter 1 - Finding your way
 
+(Starting to code)
+
 35 Pages Long
 
 **Description:**
