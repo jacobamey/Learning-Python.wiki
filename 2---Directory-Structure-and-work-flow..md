@@ -27,9 +27,10 @@ anything else I deemed important and would want to be able to refer back to.
 ***
 **Directory Structure:**
 
-I will have to main Directories:
+I will have two main Directories:
 
 **HF-Programming**
+
 **HF-Python**
 
 Under these directories I will have directories based on chapters. 
