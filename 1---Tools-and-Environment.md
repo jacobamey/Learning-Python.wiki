@@ -33,6 +33,6 @@ This page is just a brief description of what I have decided to use.
 
 **Links:**
 [OS - Fedora](http://fedoraproject.org/) |
-[IDE - PyCarm](http://www.jetbrains.com/pycharm/) |
+[IDE - PyCharm](http://www.jetbrains.com/pycharm/) |
 [IDE - Aptana (Free)](http://www.aptana.com/) |
 [Language - Python](http://www.python.org/getit/)
