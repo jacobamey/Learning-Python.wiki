@@ -6,7 +6,7 @@
 
 **Description:**
 
-Chapter 2 is all about strings. Strings strings and more strings. It covers the basis of Strings, substrings and how to use them in detail. This chapter also covers the use, format and what a Library is. As well as covering many other libraries and functions.  
+Chapter 2 is all about strings. Strings strings and more strings. It covers the basis of Strings, sub-strings and how to use them in detail. This chapter also covers the use of, format and what a Library is. As well as covering many other libraries with brief intros on methods and functions..  
 
 
 **The Code:**
