@@ -8,17 +8,17 @@ As it stands, I am currently in the phase of learning python.
 
 **I will be going through two books to start:**
  
-**Head First Programming** - This book servers as a refresh for me on programing basics and standards.
+**Head First Programming** - This book serves as a refresh for me on programing basics and standards.
                          It also uses Python as its Language of choice. So it is included in this repo.
 
 ![HF Programming](http://www.headfirstlabs.com/Images/hfprog_cover.gif)
 
-**Head First Python** - This book should cover Python and how it should look and be written. I'm hopping for something more advanced from this book as well.
+**Head First Python** - This book should cover Python and how it should look and be written. I'm hopping for something more advanced from this book as well. As it covers applications built for Phones and small devices.
 
 ![HF Python](http://www.headfirstlabs.com/Images/hf_python_cover.jpg)
 
 
-Once I have finished these books. The repo will Server as a history for me and others who decide to complete these two books. It will also house my personal Projects that I deem worthy of being placed on a public repo.
+Once I have finished these books. The repo will Server as a history for me and others who decide to complete these two books.
 
 More to come, thanks for visiting.
 
