@@ -8,7 +8,7 @@
 
 Chapter 2 is all about strings. Strings strings and more strings. It covers the basis of Strings, sub-strings and how to use them in detail. This chapter also covers the use of, format and what a Library is. As well as covering many other libraries with brief intros on methods and functions.
 
-__Note: __ Because this chapter introduced bugs and issues as part of the learning process. I decided to start submitting issue reports for those. This serves as more practice for me with GitHub as well as a good history of why I submitted code that was wrong to begin with.
+_Note:_ Because this chapter introduced bugs and issues as part of the learning process. I decided to start submitting issue reports for those. This serves as more practice for me with GitHub as well as a good history of why I submitted code that was wrong to begin with.
 
 
 **The Code:**
