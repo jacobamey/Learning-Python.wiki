@@ -48,4 +48,4 @@ When it should be using
 
 _http://beans-r-us.biz/prices-loyalty.html_
 
-This is not detrimental. The code will still functionally work. But you will be pulling the price from the marked up value for regular customers instead of the dropped price for loyalty customers. This is bad for Starbuzz and you since the code could never complete with a closing print of Buy! since you never get the low price requested. Besides, even though this is fictional. You want to provide your best to the company right? :-)
+This is not detrimental. The code will still functionally work. But you will be pulling the price from the marked up value for regular customers instead of the dropped price for loyalty customers. This is bad for Starbuzz and you since the code could never complete with a closing print of Buy! since you never get the low price requested. Besides, even though this is fictional. You want to provide your best to the Company right? :-)
