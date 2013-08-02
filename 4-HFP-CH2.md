@@ -10,6 +10,7 @@ Chapter 2 is all about strings. Strings strings and more strings. It covers the 
 
 
 **The Code:**
+
 The code used in this chapter is based around a Company called "Starbuzz". This company sells coffee and needed a program that would display the price of coffee to them. In the beginning (Before strings where introduced). The code was ugly and could not be presented to anyone. By the end you have a program that simply sends the message "Buy!" to the CEO of Starbuzz when the price of coffee is bellow a certain price. Thanks to the time library and sleep() function. Starbuzz will also not get any more letters from The Department of Webland Security (Yes its from the book) do to an accident DDOS attack against the beans-r-us company. 
 
 
@@ -36,3 +37,15 @@ The code used in this chapter is based around a Company called "Starbuzz". This 
 * `>` - greater than operator
 * `urllib.request` - library for talking to the web.
 * `time` - library for working with dates/time
+
+**ERATA:**
+
+The book uses the wrong url to pull from in the code from page 58. The book goes back to using:
+
+_http://beans-r-us.biz/prices.html_
+
+When it should be using
+
+_http://beans-r-us.biz/prices-loyalty.html_
+
+This is not detrimental. The code will still functionally work. But you will be pulling the price from the marked up value for regular customers instead of the dropped price for loyalty customers. This is bad for Starbuzz and you since the code could never complete with a closing print of Buy! since you never get the low price requested. Besides, even though this is fictional. You want to provide your best to the company right? :-)
