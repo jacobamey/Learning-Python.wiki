@@ -18,16 +18,26 @@ twitter code = [GetCoffeePrice2.py](https://github.com/jacobamey/Learning-Python
 
 Text message code = [GetCoffeePriceText.py](https://github.com/jacobamey/Learning-Python/blob/master/HF-Programming/HFP-CH3/GetCoffeePriceText.py)  -  This is working as of (8/4/2013)
 
+_Note:_ I have a Verizon phone. So I use @vtext.com. If you have a different carrier you will have to look up what your @ extension is. All Carriers to my knowledge to reference your number in email form though. You just need to figure out what yours is if its not Verizon.
+
 
 
 
 **Main Concepts Covered:**
 
-
-
+1. Avoid code duplication with functions.
+2. Parameters are variables that you can pass to functions.
+3. Functions can return values.
+4. Computers use stack frames to record and track variables.
+5. When you call a function, a new stack frame is created for the function use.
+6. Stack frames (and local variables) are thrown away when you exit a function.
+7. A variable is said to be "in scope" whenever it's value can be seen by some code.
 
 **Python Tools Covered:**
 
+* Use `def` to create (define) functions.
+* Use `return()` to send a value back to the code that called the function.
+* Pass Parameters to functions by placing them between parentheses. `()`
 
 
 **ERATA:**
