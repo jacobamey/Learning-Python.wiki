@@ -37,7 +37,7 @@ _Note:_ I have a Verizon phone. So I use @vtext.com. If you have a different car
 
 * Use `def` to create (define) functions.
 * Use `return()` to send a value back to the code that called the function.
-* Pass Parameters to functions by placing them between parentheses. `()`
+* Pass Parameters to functions by placing them between parentheses `a_function()`.
 
 
 **ERATA:**
