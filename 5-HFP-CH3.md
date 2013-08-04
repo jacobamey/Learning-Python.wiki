@@ -43,6 +43,8 @@ I also do not have an SMTP Server. So I hijacked my Google account to send the m
 
 **ERATA:**
 
+[Post from Other](http://forums.oreilly.com/topic/20756-sending-messages-to-twitter)
+
 Twitter say that from 16th August they no longer support basic authentication.
 Is there any advice on how this code can be modified?
 
