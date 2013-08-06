@@ -14,7 +14,7 @@
 
 **Main Concepts Covered:**
 
-1. programs are created from code statements.
+
 
 
 **Python Tools Covered:**
