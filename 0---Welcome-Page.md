@@ -1,5 +1,8 @@
-**Welcome to the python wiki!**
 [![Build Status](https://travis-ci.org/jacobamey/Learning-Python.png?branch=master)](https://travis-ci.org/jacobamey/Learning-Python)
+
+
+**Welcome to the python wiki!**
+
 ***
 
 I'm not sure if others will visit or stumble upon my code. Just in case I will do my best to update the wiki with pertinent information involving my code and projects.
@@ -25,5 +28,4 @@ More to come, thanks for visiting.
 **Links:** 
 [Head First Programming](http://www.headfirstlabs.com/books/hfprog/) |
 [Head First python](http://www.headfirstlabs.com/books/hfpython/)
-
 
