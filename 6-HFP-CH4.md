@@ -1,4 +1,4 @@
-### Chapter 4 -Sort it out
+### Chapter 4 - Sort it out
 
 (data in files and arrays)
 
