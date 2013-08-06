@@ -19,4 +19,3 @@
 
 **Python Tools Covered:**
 
-r
