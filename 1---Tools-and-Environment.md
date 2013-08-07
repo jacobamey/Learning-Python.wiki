@@ -29,7 +29,7 @@ This page is just a brief description of what I have decided to use.
 **Python** - The Language of choice currently. I had a class involving Python a few years ago and really liked
          it. Lately I have been feeling the limitations of Shell scripting and have always wanted a true
          Language under my belt. I decided Python would be it. We already have a PHP and Perl Guru at my
-         work. I will try to be the Python Guru :-) The current version I am working with is 3.2.3
+         work. I will try to be the Python Guru :-) The current version I am working with is 3.3.2
 
 **Links:**
 [OS - Fedora](http://fedoraproject.org/) |
