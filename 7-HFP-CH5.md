@@ -1,8 +1,8 @@
-### Chapter 5 - 
+### Chapter 5 - Putting data in its place
 
-()
+(hashes and databases)
 
- Pages Long
+30 Pages Long
 
 **Description:**
 
