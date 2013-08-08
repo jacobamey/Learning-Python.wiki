@@ -6,10 +6,12 @@
 
 **Description:**
 
+Chapter 5 covers the use of Hashes and Databases. This chapter was very straight forward and stayed true to covering hashes in details as well as a good intro to using databases.
 
 
 **The Code:**
 
+In this chapter you wright a new program that pules data from a database and displays Surfer information. You also Improve upon the High Score program form Chapter 4.  
 
 
 **Main Concepts Covered:**
