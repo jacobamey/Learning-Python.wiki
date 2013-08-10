@@ -6,6 +6,7 @@
 
 **Description:**
 
+This Chapter Teaches you Format Strings and Modules. Format Strings Where a little difficult for me to grasp right away (at least the use of them). By the end of the chapter I had the basics of what they where down as well as how to properly use and change them up. Modules turned out to be super easy. Simply put, nothing more then small pieces of code that can be imported in to other code for use.All in all a straight forward chapter. I will for sure need to read up more on formatted strings though.
 
 
 **The Code:**
