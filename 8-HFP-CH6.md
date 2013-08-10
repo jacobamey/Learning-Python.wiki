@@ -11,7 +11,7 @@ This Chapter Teaches you Format Strings and Modules. Format Strings Where a litt
 
 **The Code:**
 
-
+This Chapter has you writing a POS (Point Of Sale) System for a coffee/gym shop. In the end you have a POS system that works well and is modular enough to easily change, modify, and add too. A lot of the code is reusable too. This chapter is the start of building your own code library by the end. :-)
 
 
 **Main Concepts Covered:**
