@@ -6,11 +6,11 @@
 
 **Description:**
 
-
+Chapter 8, more GUI work. This time with data entry. In this chapter you learn more tkinter tools that allow users to enter data and for you to properly store it. No sounds this time so the chapter went off with out a hitch. In this chapter you also learn about the MVC (Model, View, Controller) and how to use data models to separate your data from your views.  
 
 **The Code:**
 
-
+In this chapter you build a shipping application. It allows a user to select a shipping depot. Input a description and apply there address. At the bottom you have a save/submit button. Very simple app. You build it a few different ways through out the chapter giving and showing you wrongs and rights when building a GUI that users will use.
 
 
 **Main Concepts Covered:**
