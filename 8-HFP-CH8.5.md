@@ -10,7 +10,7 @@ Yes this chapter is actually labeled as 8 1/2 not 9. This was a small chapter ut
 
 **The Code:**
 
-Small amount of code here. 
+Small amount of code here. You build and create a few different kinds of exceptions on top of the code from Chapter 8. You look for the same issue,error, problem. An un writable file that should be. You simply display the exception a few different ways. Finally ending with a message box the requires acknowledgement from the user.
 
 
 **Main Concepts Covered:**
