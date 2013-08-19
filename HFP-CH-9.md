@@ -6,10 +6,12 @@
 
 **Description:**
 
+More GUI tasks in this chapter, I believe the next chapter is all GUI related as well. This book should be called head first GUI programming! (Not complaining, just saying). Anyway in this chapter you learn about and use checkboxes. You also work with the Window Manager a bit more working with default settings and modifying them as needed. You also reintroduce Pygame in to the chapter and work with some other GUI tools to give the program a bit more functionality.
  
 
 **The Code:**
 
+In this Chapter you build a sound control system for a DJ. Nothing special at first. You build a gui that lets you start and stop a song (Hope you like Techno). After the first build you learn about how to destroy a GUI allowing you to use the main close button and actually have the song stop playing and go away. In the end you remove the start/stop buttons and introduce a check box and slider for the volume. It was pretty cool making the slider and then having it correctly function.
 
 
 
