@@ -6,13 +6,14 @@
 
 **Description:**
 
+In this chapter you mainly work with lists. Throughout the course of the chapter though you cover while and for loops as well as functions and if then else statements. At the end you get a small taste of recursion! All in all a very fun chapter that covered lists in detail. 
 
 
  
 
 **The Code:**
 
-
+You create a small application for a movie buff that will process his collection of Movie data. In the end you create a function that recursively moves through his data that you have listed out. it works great with a small amount of code. I need to look into recursion more since I myself still don't really get it!
 
 
 
