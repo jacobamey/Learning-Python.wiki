@@ -1,8 +1,8 @@
-### Chapter 1 -
+### Chapter 1 - Everyone loves lists
 
-()
+(meet python)
 
- Pages Long
+ 32 Pages Long
 
 **Description:**
 
@@ -22,7 +22,7 @@
 2. "Suite" - a block of Python code, which in indented to indicate grouping.
 3. "Batteries included" - a way of referring to the fact that python comes with most everything you'll need to get going quickly and productively.
 
-**IDLE Notes**
+**IDLE Notes:**
 
 1. The IDLE shell lets you experiment with your code as you write it.
 2. Adjust IDLE's preferences to suit the way you work.
