@@ -26,7 +26,7 @@
 
 1. The IDLE shell lets you experiment with your code as you write it.
 2. Adjust IDLE's preferences to suit the way you work.
-3. Remember: when working with the shell, use ALT-P for Previous ans use ALT-N for Next.
+3. Remember: when working with the shell, use **ALT-P** for Previous ans use **ALT-N** for Next.
 
 
 **Python Tools Covered:**
