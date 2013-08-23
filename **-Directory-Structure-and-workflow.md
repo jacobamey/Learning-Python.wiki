@@ -35,7 +35,7 @@ I will have two main Directories:
 
 Under these directories I will have directories based on chapters. 
 
-Chapter directories will contain code and required files for the chapter, it may contain other code writen in an attempt to solve ERATA or diffrent solution to the problem that allows working past a dependency that does not work with python3 (tweepy for example).
+Chapter directories will contain code and required files for the chapter, it may contain other code written in an attempt to solve ERRATA or different solution to the problem that allows working past a dependency that does not work with python3 (tweepy for example).
 
 Example:
 
