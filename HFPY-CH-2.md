@@ -10,7 +10,7 @@ In this Chapter you learn about Multi line comments. Turning a function into a m
 
 **The Code:**
 
-No "new"code in this chapter you simple take the print_lol() function and create a module out of it. You do add some arguments to it making it better towards the end. Most of this chapter went over how to create and share modules though.
+No "new" code in this chapter you simple take the print_lol() function and create a module out of it. You do add some arguments to it making it better towards the end. Most of this chapter went over how to create and share modules though.
 
 **Setup and basic Distribution Commands:**
 
