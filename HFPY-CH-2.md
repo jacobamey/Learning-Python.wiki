@@ -30,7 +30,7 @@ No "new"code in this chapter you simple take the print_lol() function and create
 
 **A sample setup.py file:**
 
-`from distutils.core import setup
+from distutils.core import setup
 
 setup (
         name         = 'name of the module',
@@ -41,7 +41,7 @@ setup (
         url          = 'url the code lives',
         description  = 'A short description',
         license      = 'GPLv3'
-)`
+)
 
 **Python Lingo:**
 
