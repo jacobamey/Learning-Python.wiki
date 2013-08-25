@@ -21,6 +21,8 @@ No "new"code in this chapter you simple take the print_lol() function and create
 * Register your system with PyPI: `python3 setup.py register`
 * Upload your module to PyPI: `python3 setup.py sdist upload`
 
+> These commands should be ran from insdie the same directory as the curent setup.py your working with.
+
 **Python Lingo:**
 
 1. Use a "triple-quoted string" to include a multiple-line comment in your code.
