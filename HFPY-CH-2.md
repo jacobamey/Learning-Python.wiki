@@ -1,8 +1,8 @@
-### Chapter 2 - 
+### Chapter 2 - Modules of functions
 
-()
+(sharing your code)
 
-  Pages Long
+38 Pages Long
 
 **Description:**
 
