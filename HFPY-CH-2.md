@@ -14,7 +14,7 @@ No "new"code in this chapter you simple take the print_lol() function and create
 
 [setup.py Instructions](http://docs.python.org/3.3/distutils/setupscript.html)
 
-**python distribution commands:**
+**basic python distribution commands:**
 
 **Build a distribution file:**
 `python3 setup.py sdist`
