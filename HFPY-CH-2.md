@@ -15,16 +15,20 @@ No "new"code in this chapter you simple take the print_lol() function and create
 **python distribution commands:**
 > (all commands should be run from the directory where your setup.py is for the module your working with t the moment)
 
-**Build a distribution file:** 
+**Build a distribution file:**
+ 
 `python3 setup.py sdist`
 
-**Install your distro to local python copy:** 
+**Install your distro to local python copy:**
+ 
 `sudo python3 setup.py install`
 
-**Register your system with PyPI:** 
+**Register your system with PyPI:**
+ 
 `python3 setup.py register`
 
 **Upload your module to PyPI: **
+
 `python3 setup.py sdist upload`
 
 
