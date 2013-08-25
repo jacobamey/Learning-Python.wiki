@@ -12,40 +12,21 @@ In this Chapter you learn about Multi line comments. Turning a function into a m
 
 No "new"code in this chapter you simple take the print_lol() function and create a module out of it. You do add some arguments to it making it better towards the end. Most of this chapter went over how to create and share modules though.
 
+[setup.py Instructions](http://docs.python.org/3.3/distutils/setupscript.html)
+
 **python distribution commands:**
-> (all commands should be run from the directory where your setup.py is for the module your working with t the moment)
 
 **Build a distribution file:**
- 
 `python3 setup.py sdist`
 
 **Install your distro to local python copy:**
- 
 `sudo python3 setup.py install`
 
 **Register your system with PyPI:**
- 
 `python3 setup.py register`
 
 **Upload your module to PyPI: **
-
 `python3 setup.py sdist upload`
-
-
-**A sample setup.py file:**
-
-from distutils.core import setup
-
-setup (
-        name         = 'name of the module',
-        version      = '1.0.0',
-        py_modules   = ['usually just the same as name'],
-        author       = 'The Author of the code',
-        author_email = 'author@email.com',
-        url          = 'url the code lives',
-        description  = 'A short description',
-        license      = 'GPLv3'
-)
 
 **Python Lingo:**
 
