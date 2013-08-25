@@ -19,11 +19,16 @@
 
 **Python Lingo:**
 
+1. Use a "triple-quoted string" to include a multiple-line comment in your code.
+2. "PyPI" is the Python Package Index and is well worth a visit.
+3. A "namespace" is a place in Python's memory where names exist.
+4. Python's main namespace is known as `__main__`.
 
 
 **IDLE Notes:**
 
-
+1. Press F5 to "run" the code in the IDLE edit window.
+2. When you press F5 to "load" a module's code into the IDLE shell, the module's names are specifically imported into IDLE's namespace. This is a convenience when using IDLE. within your code, you need to use the import statement explicitly.
 
 
 **Python Tools Covered:**
