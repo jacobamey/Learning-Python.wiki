@@ -4,10 +4,10 @@ This page is just a brief description of what I have decided to use.
 
 **Operating System:**
 
-**Fedora 19** - My day job is that of a Linux Systems Administrator. So Linux is my preferred working
+**Fedora 20** - My day job is that of a Linux Systems Administrator. So Linux is my preferred working
             environment. Fedora, I have always found to be a fun Distro. Uses the same package management
             system as my work environment and is well suited for forward development vs CentOS or Red Hat
-            whose packages are very old (Stability reasons for enterprise work). Fedora 19 allows me to
+            whose packages are very old (Stability reasons for enterprise work). Fedora 20 allows me to
             easily use newer Python versions and other software.
 
 
